@@ -1,5 +1,2 @@
-# Normalize EOL for all files that Git considers text files.
-* text=auto eol=lf
-addons/godot-vlc/bin/* filter=lfs diff=lfs merge=lfs -text
 addons/godot-vlc/bin/linux-x64/libgodot_vlc_debug.so filter=lfs diff=lfs merge=lfs -text
 addons/godot-vlc/bin/android-arm64/libgodot_vlc_debug.so filter=lfs diff=lfs merge=lfs -text
