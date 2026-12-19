@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://3jyw0bkv4do5"
+path="res://.godot/imported/Can we borrow your carbon emissions.ogg-4291e490e515d8acc5a75b639fdc3fdc.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/Can we borrow your carbon emissions.ogg"
+dest_files=["res://.godot/imported/Can we borrow your carbon emissions.ogg-4291e490e515d8acc5a75b639fdc3fdc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://covp5v2lbepl4"]
+
+[ext_resource type="AudioStream" uid="uid://dbkwp3y2gi5fb" path="res://addons/footstepper/sounds/-01.ogg" id="1_i5cx7"]
+[ext_resource type="AudioStream" uid="uid://15lihekht8yk" path="res://addons/footstepper/sounds/-02.ogg" id="2_npahv"]
+[ext_resource type="AudioStream" uid="uid://c6kx5xxs7v2os" path="res://addons/footstepper/sounds/-03.ogg" id="3_m60k6"]
+
+[resource]
+random_pitch = 1.1169
+random_volume_offset_db = 0.9
+streams_count = 3
+stream_0/stream = ExtResource("1_i5cx7")
+stream_1/stream = ExtResource("2_npahv")
+stream_2/stream = ExtResource("3_m60k6")

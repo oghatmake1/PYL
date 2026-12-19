@@ -1,0 +1,27 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://comh4ix772cmp"]
+
+[ext_resource type="Texture2D" uid="uid://cyuq671tadfsp" path="res://wall/tex/lvl 0/lvl 0 base.png" id="1_qfmmq"]
+[ext_resource type="Texture2D" uid="uid://d0p3dkbnrjdg2" path="res://wall/tex/lvl 0/lvl 0 normal.png" id="2_r8m5d"]
+[ext_resource type="Texture2D" uid="uid://nk0qctha6h76" path="res://wall/tex/lvl 0/lvl 0 rough.png" id="3_w6sgk"]
+
+[resource]
+albedo_texture = ExtResource("1_qfmmq")
+roughness_texture = ExtResource("3_w6sgk")
+normal_enabled = true
+normal_texture = ExtResource("2_r8m5d")
+heightmap_scale = 16.0
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_texture = ExtResource("2_r8m5d")
+subsurf_scatter_skin_mode = true
+subsurf_scatter_texture = ExtResource("2_r8m5d")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true
+uv1_world_triplanar = true
+uv2_triplanar = true
+uv2_world_triplanar = true
+texture_filter = 5
+grow_amount = -0.38
+point_size = 128.0
+proximity_fade_distance = 0.4

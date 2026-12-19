@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cucw11n5mahn"]
+
+[ext_resource type="Script" uid="uid://cy1nn0wcxq0k0" path="res://rule_86.gd" id="1_r7mkw"]
+[ext_resource type="VLCMedia" uid="uid://daelvj46d154h" path="res://ee/ba.mp4" id="2_r7mkw"]
+
+[node name="Rule86" type="Node2D" unique_id=143991566]
+script = ExtResource("1_r7mkw")
+
+[node name="VLCMediaPlayer" type="VLCMediaPlayer" parent="." unique_id=797040230]
+media = ExtResource("2_r7mkw")
+autoplay = true
+offset_left = 144.0
+offset_right = 1008.0
+offset_bottom = 648.0

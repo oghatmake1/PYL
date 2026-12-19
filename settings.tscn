@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ba2flxhpcv8ot"]
+
+[ext_resource type="Script" uid="uid://c3ui88mgc5twp" path="res://settings.gd" id="1_x2hje"]
+
+[node name="Node2D" type="Node2D" unique_id=1662077464]
+script = ExtResource("1_x2hje")
+
+[node name="options" type="Control" parent="." unique_id=1827148957]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CheckButton" type="CheckButton" parent="options" unique_id=1873795050]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 89.0
+offset_right = 237.0
+offset_bottom = 120.0
+text = "fxaa"

@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://d16u1y356ow81"]
+
+[ext_resource type="ArrayMesh" uid="uid://cet0s0iiq3rb5" path="res://run.obj" id="1_ifad6"]
+[ext_resource type="Script" uid="uid://dco3ifk6l6d7m" path="res://collider.gd" id="2_i0e08"]
+
+[node name="Run" type="Node3D" unique_id=644361921]
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=1392541641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -167.4)
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="Node3D2" unique_id=1561230250]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, 50.709457)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="Node3D2" unique_id=2072589790]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, 106.50945)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="Node3D2" unique_id=1115929983]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, 78.60945)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="Node3D2" unique_id=1772374548]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, 134.40945)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="Node3D2" unique_id=1518310006]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, 162.30946)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Node3D2" unique_id=315344326]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, -88.79056)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Node3D2" unique_id=881420695]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, -32.99054)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Node3D2" unique_id=1257093990]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, 22.80946)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="Node3D2" unique_id=288376921]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, -60.89055)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Node3D2" unique_id=464036609]
+transform = Transform3D(1, 0, 0, 0, 0.0038033195, 0.9999928, 0, -0.9999928, 0.0038033195, 4, 4.117579, -5.0905457)
+light_color = Color(1, 0, 0, 1)
+light_energy = 44.195
+light_indirect_energy = 16.135
+light_volumetric_fog_energy = 0.0
+light_specular = 0.032
+shadow_enabled = true
+spot_range = 209.41298
+spot_angle = 89.99
+
+[node name="Run2" type="MeshInstance3D" parent="Node3D2" unique_id=1505798017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 166.6019)
+mesh = ExtResource("1_ifad6")
+script = ExtResource("2_i0e08")

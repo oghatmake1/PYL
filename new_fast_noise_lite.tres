@@ -1,0 +1,10 @@
+[gd_resource type="FastNoiseLite" format=3 uid="uid://btidtdsn81d23"]
+
+[resource]
+noise_type = 4
+frequency = 0.8193
+fractal_type = 0
+fractal_gain = 7.475
+domain_warp_type = 1
+domain_warp_frequency = 25.27
+domain_warp_fractal_type = 0

@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://djh1y5g45f68n"]
+
+[ext_resource type="PackedScene" uid="uid://ddij85sx1mku" path="res://backrooms.glb" id="1_noarx"]
+[ext_resource type="Script" uid="uid://b8kraubkqkhkc" path="res://node_3d.gd" id="1_r3fl7"]
+[ext_resource type="PackedScene" uid="uid://dasabj0i5wtrx" path="res://addons/real-controller/character.tscn" id="2_a0tk4"]
+[ext_resource type="ArrayMesh" uid="uid://ykb7o8ml7o66" path="res://backrooms.obj" id="4_jka67"]
+[ext_resource type="AudioStream" uid="uid://l4k4sx7lks8m" path="res://cc amb.mp3" id="4_tereu"]
+[ext_resource type="Script" uid="uid://bfwyjcvtiew6d" path="res://addons/footstepper/footstepper.gd" id="5_i5arm"]
+[ext_resource type="AudioStream" uid="uid://covp5v2lbepl4" path="res://carpet.tres" id="10_6iypd"]
+[ext_resource type="Environment" uid="uid://ix1e55wk4gbk" path="res://spagetti/new_environment.tres" id="10_cdqbm"]
+[ext_resource type="Script" uid="uid://dco3ifk6l6d7m" path="res://collider.gd" id="10_imku0"]
+[ext_resource type="NavigationMesh" uid="uid://bpqtvckvm4ste" path="res://new_navigation_mesh.tres" id="10_tereu"]
+[ext_resource type="PackedScene" uid="uid://ckc8n13udeenn" path="res://hud.tscn" id="11_cdqbm"]
+[ext_resource type="AudioStream" uid="uid://dd77ec8vhv8u" path="res://amb.ogg" id="11_tereu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vkqoe"]
+size = Vector3(6556, 0, 5656)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vkqoe"]
+
+[node name="Node3D" type="Node3D" unique_id=1001319668]
+script = ExtResource("1_r3fl7")
+next_level_timer = 60
+
+[node name="br" parent="." unique_id=298041836 instance=ExtResource("1_noarx")]
+transform = Transform3D(1.45, 0, 0, 0, 1.45, 0, 0, 0, 1.45, 49.71512, 0.010581195, -0.9949975)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="br" unique_id=1821864749]
+transform = Transform3D(0.6896551, 0, 0, 0, 0.6896551, 0, 0, 0, 0.6896551, -34.286285, -0.0072973757, 0.68620515)
+collision_layer = 9437185
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="br/StaticBody3D" unique_id=650113233]
+shape = SubResource("BoxShape3D_vkqoe")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="br" unique_id=1657930551]
+transform = Transform3D(0.6896102, 0, 0.007867338, 0, 0.68965507, 0, -0.007867338, 0, 0.6896102, -71.258545, 2.107676, 11.466015)
+stream = ExtResource("4_tereu")
+volume_db = 10.0
+unit_size = 1.0
+autoplay = true
+area_mask = 4
+doppler_tracking = 2
+parameters/looping = true
+
+[node name="Character" parent="." unique_id=1913778194 instance=ExtResource("2_a0tk4")]
+transform = Transform3D(-0.99836683, 0, 0.057128217, 0, 1, 0, -0.057128217, 0, -0.99836683, -22.376766, 0.7268177, -4.0959635)
+disable_mode = 2
+floor_constant_speed = true
+floor_snap_length = 0.11
+platform_floor_layers = 4293918719
+safe_margin = 0.1
+tilt_limit = 1.57
+footstep_distance = 4.0
+camera_bob_amplitude = 0.2
+physical_tilt_angle = 0.04
+camera_follow_speed = 8.3
+
+[node name="Node3D" type="Node3D" parent="Character" unique_id=1958605463]
+visible = false
+script = ExtResource("5_i5arm")
+
+[node name="AudioStreamPlayer3D4" type="AudioStreamPlayer3D" parent="Character" unique_id=752214323]
+stream = ExtResource("11_tereu")
+attenuation_model = 3
+volume_db = -3.0
+autoplay = true
+max_distance = 4096.0
+panning_strength = 0.0
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Character" unique_id=567745964]
+stream = ExtResource("10_6iypd")
+volume_db = 80.0
+max_distance = 4096.0
+panning_strength = 0.3
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=62145430]
+transform = Transform3D(0.21499997, 0, 0, 0, 0.21499997, 0, 0, 0, 0.21499997, -111.397, -5.1, -50.99)
+navigation_mesh = ExtResource("10_tereu")
+use_edge_connections = false
+
+[node name="collision" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=987311726]
+transform = Transform3D(-6.338151e-08, -1.45, 0, 1.45, -6.338151e-08, 0, 0, 0, 1.45, 49.715, 0.011, -0.995)
+top_level = true
+visible = false
+sorting_use_aabb_center = false
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 4096.0
+mesh = ExtResource("4_jka67")
+script = ExtResource("10_imku0")
+
+[node name="WorldEnvironment2" type="WorldEnvironment" parent="." unique_id=895299238]
+environment = ExtResource("10_cdqbm")
+
+[node name="Hud" parent="." unique_id=2026619146 instance=ExtResource("11_cdqbm")]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1155784428]
+transform = Transform3D(0.6602065, 0, 0.75108415, 0, 1, 0, -0.75108415, 0, 0.6602065, -16.646374, 1.6279881, -31.12162)
+size = Vector3(0.213, 0.001, 0.297)
+material = SubResource("StandardMaterial3D_vkqoe")

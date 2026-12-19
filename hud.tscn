@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://ckc8n13udeenn"]
+
+[ext_resource type="Script" uid="uid://bw8n1cdjnbh3k" path="res://spagetti/onlyshowifmobile.gd" id="1_64ctp"]
+[ext_resource type="Script" uid="uid://dhmphg215baeh" path="res://spagetti/noise.gd" id="2_8sq4i"]
+[ext_resource type="FastNoiseLite" uid="uid://btidtdsn81d23" path="res://new_fast_noise_lite.tres" id="2_640wx"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_640wx"]
+width = 1000
+height = 602
+noise = ExtResource("2_640wx")
+normalize = false
+seamless_blend_skirt = 0.0
+bump_strength = 73.5
+
+[node name="Hud" type="Node2D" unique_id=1159035155]
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="." unique_id=352551408]
+visible = false
+offset_left = 161.0
+offset_top = 418.0
+offset_right = 201.0
+offset_bottom = 459.0
+joystick_mode = 1
+joystick_size = 175.0
+action_left = &"left"
+action_right = &"right"
+action_up = &"forward"
+action_down = &"backward"
+script = ExtResource("1_64ctp")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1499255214]
+modulate = Color(1, 1, 1, 0.07450981)
+offset_right = 575.9998
+offset_bottom = 324.0
+scale = Vector2(2.0000007, 2)
+texture = SubResource("NoiseTexture2D_640wx")
+expand_mode = 2
+script = ExtResource("2_8sq4i")

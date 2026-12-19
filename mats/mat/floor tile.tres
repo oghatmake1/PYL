@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dn2e1se6rqaoq"]
+
+[ext_resource type="Texture2D" uid="uid://7inv5wq3j2b3" path="res://mats/tex/Floor Tile/Poliigon_TilesCeramicWhite_6956_BaseColor.webp" id="1_3txkf"]
+[ext_resource type="Texture2D" uid="uid://dqy7utyqtonge" path="res://mats/tex/Floor Tile/Poliigon_TilesCeramicWhite_6956_AmbientOcclusion.webp" id="2_hwkpx"]
+[ext_resource type="Texture2D" uid="uid://crsf4fb6yd5ya" path="res://mats/tex/Floor Tile/Poliigon_TilesCeramicWhite_6956_Displacement.webp" id="3_pvx6n"]
+[ext_resource type="Texture2D" uid="uid://dg7cd0lohoblj" path="res://mats/tex/Floor Tile/Poliigon_TilesCeramicWhite_6956_Normal.webp" id="4_nry5r"]
+[ext_resource type="Texture2D" uid="uid://bs3xp70b0k5os" path="res://mats/tex/Floor Tile/Poliigon_TilesCeramicWhite_6956_Roughness.webp" id="5_8key3"]
+
+[resource]
+albedo_texture = ExtResource("1_3txkf")
+roughness_texture = ExtResource("5_8key3")
+normal_enabled = true
+normal_texture = ExtResource("4_nry5r")
+ao_enabled = true
+ao_texture = ExtResource("2_hwkpx")
+heightmap_enabled = true
+heightmap_texture = ExtResource("3_pvx6n")
+uv1_scale = Vector3(1.105, 1.105, 1.105)
+uv1_triplanar = true
+uv1_world_triplanar = true

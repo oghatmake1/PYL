@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://4j5cgcmhcyie"]
+
+[ext_resource type="Script" uid="uid://ciksmddfk3dvu" path="res://node_3ds.gd" id="1_a5hr5"]
+[ext_resource type="PackedScene" uid="uid://ckc8n13udeenn" path="res://hud.tscn" id="2_3x8ic"]
+[ext_resource type="PackedScene" uid="uid://dasabj0i5wtrx" path="res://addons/real-controller/character.tscn" id="3_b57g3"]
+[ext_resource type="Script" uid="uid://bfwyjcvtiew6d" path="res://addons/footstepper/footstepper.gd" id="4_rvpmq"]
+[ext_resource type="AudioStream" uid="uid://covp5v2lbepl4" path="res://carpet.tres" id="5_3l5i6"]
+[ext_resource type="Script" uid="uid://ckgdqhyj4ytt3" path="res://stingers.gd" id="7_3x8ic"]
+[ext_resource type="AudioStream" uid="uid://c4jbgqfn18ha" path="res://hfgd-01.ogg" id="7_b57g3"]
+[ext_resource type="PackedScene" uid="uid://d16u1y356ow81" path="res://run.tscn" id="8_a5hr5"]
+[ext_resource type="AudioStream" uid="uid://bs3pmjggrj8ps" path="res://hfgd-02.ogg" id="8_b57g3"]
+[ext_resource type="PackedScene" uid="uid://dphad3emonv4w" path="res://fire_escape__exit_doors.glb" id="11_rvpmq"]
+
+[sub_resource type="AudioStream" id="AudioStream_vkqoe"]
+
+[sub_resource type="Environment" id="Environment_th6a2"]
+glow_intensity = 1.4
+volumetric_fog_enabled = true
+volumetric_fog_albedo = Color(1, 0, 0, 1)
+
+[node name="Node3D" type="Node3D" unique_id=1001319668]
+script = ExtResource("1_a5hr5")
+
+[node name="Hud" parent="." unique_id=2026619146 instance=ExtResource("2_3x8ic")]
+
+[node name="Character" parent="." unique_id=1913778194 instance=ExtResource("3_b57g3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.379, 1.566, 6.0958977)
+disable_mode = 2
+floor_constant_speed = true
+floor_snap_length = 0.11
+safe_margin = 0.1
+camera_bob_amplitude = 0.01
+physical_tilt_angle = 0.05
+camera_follow_speed = 8.3
+
+[node name="Node3D" type="Node3D" parent="Character" unique_id=1958605463]
+visible = false
+script = ExtResource("4_rvpmq")
+
+[node name="AudioStreamPlayer3D4" type="AudioStreamPlayer3D" parent="Character" unique_id=752214323]
+attenuation_model = 3
+volume_db = 80.0
+unit_size = 13.13
+max_db = 6.0
+max_distance = 4096.0
+panning_strength = 0.0
+script = ExtResource("7_3x8ic")
+stinger = ExtResource("7_b57g3")
+loop_stream = ExtResource("8_b57g3")
+release_stream = SubResource("AudioStream_vkqoe")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Character" unique_id=567745964]
+stream = ExtResource("5_3l5i6")
+volume_db = 80.0
+max_distance = 4096.0
+max_polyphony = 547
+panning_strength = 0.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=297880829]
+environment = SubResource("Environment_th6a2")
+
+[node name="Run2" parent="." unique_id=644361921 instance=ExtResource("8_a5hr5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 279)
+
+[node name="Run3" parent="." unique_id=1402724323 instance=ExtResource("8_a5hr5")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -10.802751, 0, -9.425244)
+
+[node name="Sketchfab_Scene" parent="Run3" unique_id=1425914718 instance=ExtResource("11_rvpmq")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -0.9789047, -1.34, -14.80275)
+
+[node name="Run3" parent="Run3" unique_id=170847869 instance=ExtResource("8_a5hr5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1678.458, 0, -9.424988)
+
+[node name="Sketchfab_Scene" parent="Run3/Run3" unique_id=535639229 instance=ExtResource("11_rvpmq")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -0.9790039, -1.34, -5.4177194)

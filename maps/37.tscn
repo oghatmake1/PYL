@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cuicuo1u0j4x7"]
+
+[ext_resource type="PackedScene" uid="uid://dlhkilswv26lo" path="res://maps/poolrooms.glb" id="1_ewm7b"]
+[ext_resource type="ArrayMesh" uid="uid://d0vrkywxbp565" path="res://maps/poolscolliders.obj" id="2_yotjf"]
+[ext_resource type="Script" uid="uid://dco3ifk6l6d7m" path="res://collider.gd" id="3_m2vg3"]
+[ext_resource type="ArrayMesh" uid="uid://cma2es5m4pnr7" path="res://maps/Untitled5.obj" id="4_m2vg3"]
+
+[node name="37" type="Node3D" unique_id=1505711522]
+
+[node name="Sketchfab_Scene" parent="." unique_id=1584488124 instance=ExtResource("1_ewm7b")]
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=362008231]
+gi_mode = 0
+mesh = ExtResource("2_yotjf")
+script = ExtResource("3_m2vg3")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1715231622]
+visible = false
+ignore_occlusion_culling = true
+gi_mode = 0
+mesh = ExtResource("4_m2vg3")
+script = ExtResource("3_m2vg3")

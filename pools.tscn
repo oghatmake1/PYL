@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://c41p84tdfxmgs"]
+
+[ext_resource type="PackedScene" uid="uid://dasabj0i5wtrx" path="res://addons/real-controller/character.tscn" id="1_41c8f"]
+[ext_resource type="Script" uid="uid://bwp7ixkdk4xdy" path="res://pools.gd" id="1_drfhk"]
+[ext_resource type="Script" uid="uid://bfwyjcvtiew6d" path="res://addons/footstepper/footstepper.gd" id="2_5ly83"]
+[ext_resource type="AudioStream" uid="uid://covp5v2lbepl4" path="res://carpet.tres" id="4_imkac"]
+[ext_resource type="AudioStream" uid="uid://dvm5gr3ybgq3g" path="res://37_amb.ogg" id="5_drfhk"]
+[ext_resource type="PackedScene" uid="uid://cuicuo1u0j4x7" path="res://maps/37.tscn" id="5_ywfm8"]
+[ext_resource type="PackedScene" uid="uid://ckc8n13udeenn" path="res://hud.tscn" id="6_5ly83"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5ly83"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_drfhk"]
+sky_material = SubResource("ProceduralSkyMaterial_5ly83")
+
+[sub_resource type="Environment" id="Environment_imkac"]
+background_mode = 2
+sky = SubResource("Sky_drfhk")
+glow_enabled = true
+
+[node name="Pools" type="Node3D" unique_id=1387138150]
+script = ExtResource("1_drfhk")
+
+[node name="37" parent="." unique_id=1505711522 instance=ExtResource("5_ywfm8")]
+transform = Transform3D(1.5000002, 0, 0, 0, 1.5, 0, 0, 0, 1.5000001, -10.683328, 0, -7.889225)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=23924187]
+transform = Transform3D(61331.375, 0, 0, 0, 15560.479, 0, 0, 0, 73752.46, 0, 0, -57.798607)
+monitoring = false
+monitorable = false
+gravity_space_override = 3
+gravity_point = true
+gravity = -32.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2080644118]
+environment = SubResource("Environment_imkac")
+
+[node name="Character" parent="." unique_id=1913778194 instance=ExtResource("1_41c8f")]
+transform = Transform3D(-0.99836683, 0, 0.057128217, 0, 1, 0, -0.057128217, 0, -0.99836683, -15.343479, 0.7268177, -7.7912064)
+disable_mode = 2
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+wall_min_slide_angle = 0.31241393
+floor_constant_speed = true
+floor_block_on_wall = false
+floor_max_angle = 1.3927728
+floor_snap_length = 0.3
+safe_margin = 0.08
+tilt_limit = 1.57
+footstep_distance = 4.0
+camera_bob_amplitude = 0.2
+physical_tilt_angle = 0.04
+camera_follow_speed = 8.3
+
+[node name="Node3D" type="Node3D" parent="Character" unique_id=1801104178]
+visible = false
+script = ExtResource("2_5ly83")
+
+[node name="AudioStreamPlayer3D4" type="AudioStreamPlayer3D" parent="Character" unique_id=867498502]
+stream = ExtResource("5_drfhk")
+attenuation_model = 3
+volume_db = -3.0
+autoplay = true
+max_distance = 4096.0
+panning_strength = 0.0
+parameters/looping = true
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Character" unique_id=462817148]
+stream = ExtResource("4_imkac")
+volume_db = 80.0
+max_distance = 4096.0
+panning_strength = 0.3
+
+[node name="Hud" parent="." unique_id=1159035155 instance=ExtResource("6_5ly83")]

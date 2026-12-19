@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://7qlp2kcsfw1b"]
+
+[node name="Node2D" type="Node2D" unique_id=932390207]
+
+[node name="Label" type="Label" parent="." unique_id=345730016]
+offset_left = 298.0
+offset_top = 648.0
+offset_right = 858.0
+offset_bottom = 2696.0
+text = "Main Dev:
+OGHatMaker"
+horizontal_alignment = 1

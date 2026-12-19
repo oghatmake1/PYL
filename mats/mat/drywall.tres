@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://l3t1plcejdun"]
+
+[ext_resource type="Texture2D" uid="uid://dme78y7504bhp" path="res://mats/tex/drywall/sprayed-wall-1_ao.png" id="1_epxkr"]
+[ext_resource type="Texture2D" uid="uid://bf6s4dqvhwhor" path="res://mats/tex/drywall/sprayed-wall-1_height.png" id="2_5dfnw"]
+[ext_resource type="Texture2D" uid="uid://gxo2bs4nynr" path="res://mats/tex/drywall/sprayed-wall-1_normal-dx.png" id="3_mclma"]
+[ext_resource type="Texture2D" uid="uid://dox4xr680qqc7" path="res://mats/tex/drywall/sprayed-wall-1_roughness.png" id="4_ab8pt"]
+
+[resource]
+albedo_color = Color(0.6667525, 0.66675264, 0.6667525, 1)
+roughness_texture = ExtResource("4_ab8pt")
+normal_enabled = true
+normal_texture = ExtResource("3_mclma")
+bent_normal_enabled = true
+ao_enabled = true
+ao_texture = ExtResource("1_epxkr")
+heightmap_enabled = true
+heightmap_scale = 1.0
+heightmap_texture = ExtResource("2_5dfnw")
+uv1_triplanar = true
+uv1_world_triplanar = true
