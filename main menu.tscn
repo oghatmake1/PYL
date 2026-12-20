@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cfyuxpm2rp8lf"]
 
 [ext_resource type="Script" uid="uid://dtgqrubcrspo" path="res://main_menu.gd" id="1_bajiw"]
-[ext_resource type="AudioStream" uid="uid://3jyw0bkv4do5" path="res://music/Can we borrow your carbon emissions.ogg" id="2_bajiw"]
+[ext_resource type="AudioStream" uid="uid://crg6vexns764y" path="res://music/Can we borrow your carbon emissions.ogg" id="2_bajiw"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vkqoe"]
 font_size = 100

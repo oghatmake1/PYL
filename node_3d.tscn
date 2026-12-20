@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://djh1y5g45f68n"]
 
-[ext_resource type="PackedScene" uid="uid://ddij85sx1mku" path="res://backrooms.glb" id="1_noarx"]
+[ext_resource type="PackedScene" uid="uid://ck6w258opv4ut" path="res://backrooms.glb" id="1_noarx"]
 [ext_resource type="Script" uid="uid://b8kraubkqkhkc" path="res://node_3d.gd" id="1_r3fl7"]
 [ext_resource type="PackedScene" uid="uid://dasabj0i5wtrx" path="res://addons/real-controller/character.tscn" id="2_a0tk4"]
-[ext_resource type="ArrayMesh" uid="uid://ykb7o8ml7o66" path="res://backrooms.obj" id="4_jka67"]
-[ext_resource type="AudioStream" uid="uid://l4k4sx7lks8m" path="res://cc amb.mp3" id="4_tereu"]
+[ext_resource type="ArrayMesh" uid="uid://b55drc430gjrk" path="res://backrooms.obj" id="4_jka67"]
+[ext_resource type="AudioStream" uid="uid://diawyr8vyalbb" path="res://cc amb.mp3" id="4_tereu"]
 [ext_resource type="Script" uid="uid://bfwyjcvtiew6d" path="res://addons/footstepper/footstepper.gd" id="5_i5arm"]
 [ext_resource type="AudioStream" uid="uid://covp5v2lbepl4" path="res://carpet.tres" id="10_6iypd"]
 [ext_resource type="Environment" uid="uid://ix1e55wk4gbk" path="res://spagetti/new_environment.tres" id="10_cdqbm"]
 [ext_resource type="Script" uid="uid://dco3ifk6l6d7m" path="res://collider.gd" id="10_imku0"]
 [ext_resource type="NavigationMesh" uid="uid://bpqtvckvm4ste" path="res://new_navigation_mesh.tres" id="10_tereu"]
 [ext_resource type="PackedScene" uid="uid://ckc8n13udeenn" path="res://hud.tscn" id="11_cdqbm"]
-[ext_resource type="AudioStream" uid="uid://dd77ec8vhv8u" path="res://amb.ogg" id="11_tereu"]
+[ext_resource type="AudioStream" uid="uid://db6ywu18ppkq3" path="res://amb.ogg" id="11_tereu"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vkqoe"]
 size = Vector3(6556, 0, 5656)
@@ -70,6 +70,7 @@ volume_db = -3.0
 autoplay = true
 max_distance = 4096.0
 panning_strength = 0.0
+parameters/looping = true
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Character" unique_id=567745964]
 stream = ExtResource("10_6iypd")
